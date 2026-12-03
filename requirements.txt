@@ -1,0 +1,7 @@
+matplotlib
+numpy
+scipy
+tqdm
+numba
+PyQt6
+networkx
